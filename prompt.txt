@@ -1,0 +1,5 @@
+Build a fresh entry for the make.fun bounty "One Word for Your Wi-Fi
+Speed Right Now": a program that writes one unforgettable word for the
+Wi-Fi speed right now plus a punchy note of eight words or fewer to
+/output/entry.txt, all inside 180 characters. Verify the bounty is
+free and open in its kit first, test locally, and commit.
